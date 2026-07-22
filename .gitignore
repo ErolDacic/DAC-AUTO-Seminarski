@@ -1,0 +1,51 @@
+# Python keširani fajlovi
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtuelna okruženja
+.venv/
+venv/
+env/
+ENV/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# Streamlit osjetljiva podešavanja
+.streamlit/secrets.toml
+
+# Lokalna SQLite baza i pomoćni fajlovi
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+
+# Log fajlovi
+*.log
+
+# Operativni sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build i distribucija
+build/
+dist/
+*.egg-info/
+
+# Privremeni i rezervni fajlovi
+*.tmp
+*.temp
+*.bak
+~$*
